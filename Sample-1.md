@@ -124,6 +124,6 @@ class _MyHomePageState extends State<MyHomePage> {
 
 ```
 
-and the result
+
 ![result](http://flutterdev.site/public/images/slider.gif)
 
