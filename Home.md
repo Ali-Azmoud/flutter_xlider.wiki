@@ -1,4 +1,4 @@
-Hi
+Hi  
 This section is a showcase of what users have built using this package. if you think you've made a great slider, please share your code snippet with others.
 
 Here is a gallery of what users have made:  
