@@ -10,4 +10,4 @@ Here is a gallery of what users have made:
 ![Radio Dial](https://github.com/Ali-Azmoud/flutter_xlider/blob/master/wiki-images/waves.gif)  
 
 3. [Old Radio Dial](https://github.com/Ali-Azmoud/flutter_xlider/wiki/radio-dial)  by [Ali Azmoude](https://github.com/Ali-Azmoud)  
-![Radio Dial](https://github.com/Ali-Azmoud/flutter_xlider/blob/master/wiki-images/radiodial.gif)  
+![Radio Dial](https://github.com/Ali-Azmoud/flutter_xlider/blob/master/wiki-images/dirtydial.gif)  
