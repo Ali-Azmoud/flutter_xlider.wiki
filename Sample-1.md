@@ -136,5 +136,5 @@ class _MyHomePageState extends State<MyHomePage> {
 ```
 
 
-![result](wiki-images/alphabet.gif)
+![result](https://github.com/Ali-Azmoud/flutter_xlider/blob/master/wiki-images/alphabet.gif)
 
