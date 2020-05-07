@@ -3,5 +3,5 @@ This section is a showcase of what users have built using this package. if you t
 
 Here is a gallery of what users have made:  
 
-1. [Alphabet Range](https://github.com/Ali-Azmoud/flutter_xlider/wiki/Sample-1)  by [Ali Azmoude](https://github.com/Ali-Azmoud)  
+1. [Alphabet Range](https://github.com/Ali-Azmoud/flutter_xlider/wiki/alphabet-range)  by [Ali Azmoude](https://github.com/Ali-Azmoud)  
 ![Alphabet Range](http://flutterdev.site/public/images/slider.gif)  
