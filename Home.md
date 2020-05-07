@@ -5,3 +5,6 @@ Here is a gallery of what users have made:
 
 1. [Alphabet Range](https://github.com/Ali-Azmoud/flutter_xlider/wiki/alphabet-range)  by [Ali Azmoude](https://github.com/Ali-Azmoud)  
 ![Alphabet Range](https://github.com/Ali-Azmoud/flutter_xlider/blob/master/wiki-images/alphabet.gif)  
+
+2. [Radio Dial](https://github.com/Ali-Azmoud/flutter_xlider/wiki/radio-dial)  by [Ali Azmoude](https://github.com/Ali-Azmoud)  
+![Radio Dial](https://github.com/Ali-Azmoud/flutter_xlider/blob/master/wiki-images/waves.gif)  
