@@ -35,15 +35,6 @@ class _MyHomePageState extends State<MyHomePage> {
               color: Color(0xff222222),
               height: 200,
               child: FlutterSlider(
-/*                  foregroundDecoration: BoxDecoration(
-                      image: DecorationImage(
-                        colorFilter:
-                        ColorFilter.mode(Color(0xff888888).withOpacity(0.45),
-                            BlendMode.multiply),
-                        image: new ExactAssetImage('assets/dog.png'),
-                        fit: BoxFit.cover,
-                      )
-                  ),*/
                   min: 0,
                   max: 100,
                   values: [rdellv],
