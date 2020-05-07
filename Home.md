@@ -7,10 +7,10 @@ Here is a gallery of what users have made:
 ![Alphabet Range](https://github.com/Ali-Azmoud/flutter_xlider/blob/master/wiki-images/alphabet.gif)  
 
 2. [Sound Wave Range](https://github.com/Ali-Azmoud/flutter_xlider/wiki/radio-dial)  by [Ali Azmoude](https://github.com/Ali-Azmoud)  
-![Radio Dial](https://github.com/Ali-Azmoud/flutter_xlider/blob/master/wiki-images/waves.gif)  
+![Sound Wave Range](https://github.com/Ali-Azmoud/flutter_xlider/blob/master/wiki-images/waves.gif)  
 
 3. [Old Radio Dial](https://github.com/Ali-Azmoud/flutter_xlider/wiki/radio-dial)  by [Ali Azmoude](https://github.com/Ali-Azmoud)  
-![Radio Dial](https://github.com/Ali-Azmoud/flutter_xlider/blob/master/wiki-images/dirtydial.gif)  
+![Old Radio Dial](https://github.com/Ali-Azmoud/flutter_xlider/blob/master/wiki-images/dirtydial.gif)  
 
 4. [Alone in the Dark](https://github.com/Ali-Azmoud/flutter_xlider/wiki/radio-dial)  by [Ali Azmoude](https://github.com/Ali-Azmoud)  
-![Radio Dial](https://github.com/Ali-Azmoud/flutter_xlider/blob/master/wiki-images/aloneinthedark.gif)  
+![Alone in the Dark](https://github.com/Ali-Azmoud/flutter_xlider/blob/master/wiki-images/aloneinthedark.gif)  
